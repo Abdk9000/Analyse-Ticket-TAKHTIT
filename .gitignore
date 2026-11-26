@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+
+# Donnees et fichiers potentiellement confidentiels
+*.csv
+*.json
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+
+# Notebooks et exports
+*.ipynb
+*.html
+
+# Modeles et fichiers binaires
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Dossiers de donnees et resultats
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Fichiers temporaires
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
